@@ -39,16 +39,16 @@ PM Tools:       Jira · Confluence · Asana · Salesforce · Rocketlane · Atlas
 
 ## Featured Projects
 
-### 🛠 CSV Processing Tool
+### 🛠 [CSV Processing Tool](https://github.com/omermbutt/csv-processing-tool)
 Browser-based utility for client data workflows — JSON field extraction, column manipulation, dynamic filtering, and CSV export. Built to handle real-world data quality challenges at scale.
 
-### 📊 Customer Import Dashboard
+### 📊 [Customer Import Dashboard](https://github.com/omermbutt/customer-import-dashboard)
 FastAPI application with WebSocket-based real-time progress tracking, bulk CSV import, per-record API validation, and an Account Audit Dashboard tab. Designed for operational teams managing high-volume client data.
 
-### 🔗 Webhook Integration Pipeline
+### 🔗 [Webhook Integration Pipeline](https://github.com/omermbutt/webhook-integration-pipeline)
 Elementor form → Blueshift event pipeline with custom field mapping, error handling, and delivery validation. Reduced manual intervention in lead capture workflows.
 
-### 🗄 Athena Query Library
+### 🗄 [Athena Query Library](https://github.com/omermbutt/athena-query-library)
 SQL query suite for beacon event processing across large partitioned datasets — JSON field extraction, funnel analysis, and cross-client performance reporting via AWS Athena.
 
 ---
