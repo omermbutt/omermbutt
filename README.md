@@ -45,12 +45,6 @@ Browser-based utility for client data workflows — JSON field extraction, colum
 ### 📊 [Customer Import Dashboard](https://github.com/omermbutt/customer-import-dashboard)
 FastAPI application with WebSocket-based real-time progress tracking, bulk CSV import, per-record API validation, and an Account Audit Dashboard tab. Designed for operational teams managing high-volume client data.
 
-### 🔗 [Webhook Integration Pipeline](https://github.com/omermbutt/webhook-integration-pipeline)
-Elementor form → Blueshift event pipeline with custom field mapping, error handling, and delivery validation. Reduced manual intervention in lead capture workflows.
-
-### 🗄 [Athena Query Library](https://github.com/omermbutt/athena-query-library)
-SQL query suite for beacon event processing across large partitioned datasets — JSON field extraction, funnel analysis, and cross-client performance reporting via AWS Athena.
-
 ---
 
 ## Career Highlights
